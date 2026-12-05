@@ -1,97 +1,6 @@
 {
-  "updatedAt": "2026-11-30T01:58:30+09:00",
+  "updatedAt": "2026-12-06T00:10:00+09:00",
   "events": [
-    {
-      "id": "youtube:aimi:WAggkIoRwCQ",
-      "seiyuuIds": [
-        "aimi"
-      ],
-      "date": "2026-11-13",
-      "time": "12:00",
-      "title": "【グルメ】東京・小平駅のワンマンライブ会場を下見してごはんを食べよう😋‼️【カフェ】",
-      "category": "program",
-      "source": "youtube",
-      "note": "AIMI official YouTube Channel · 公式YouTube",
-      "url": "https://www.youtube.com/watch?v=WAggkIoRwCQ"
-    },
-    {
-      "id": "youtube:tachibana-azusa:6VDgl5LxVqE",
-      "seiyuuIds": [
-        "tachibana-azusa"
-      ],
-      "date": "2026-11-13",
-      "time": "21:00",
-      "title": "【公開収録回！病みキャラ王降臨！？】『春日さくら・伊駒ゆりえ・橘 杏咲のパジャマナイト』【新人声優三姉妹】（2026年11月6日公開/シリーズ第9.5回）",
-      "category": "program",
-      "source": "youtube",
-      "note": "GA文庫チャンネル · パジャナイ",
-      "url": "https://www.youtube.com/watch?v=6VDgl5LxVqE"
-    },
-    {
-      "id": "rule:aimi:kizuna-radio:2026-11-16",
-      "seiyuuIds": [
-        "aimi"
-      ],
-      "date": "2026-11-16",
-      "time": "20:30",
-      "title": "話しTARINAI！キズナラジオ！",
-      "category": "radio",
-      "source": "rule",
-      "note": "毎週月曜 20:30〜21:00 · ニッポン放送（翌火曜 HiBiKi 配信）",
-      "url": "https://www.1242.com/"
-    },
-    {
-      "id": "anilist:209219:ep7",
-      "seiyuuIds": [
-        "tachibana-azusa"
-      ],
-      "date": "2026-11-16",
-      "time": "22:00",
-      "title": "転生ゴブリンだけど質問ある？ 第7話",
-      "category": "anime",
-      "source": "anilist",
-      "note": "CV: クロエ（橘杏咲）",
-      "url": "https://anilist.co/anime/209219"
-    },
-    {
-      "id": "anilist:211778:ep7",
-      "seiyuuIds": [
-        "tachibana-azusa"
-      ],
-      "date": "2026-11-18",
-      "time": "22:00",
-      "title": "世界最強の魔女、始めました 第7話",
-      "category": "anime",
-      "source": "anilist",
-      "note": "CV: ローナ・ハーミット（橘杏咲）",
-      "url": "https://anilist.co/anime/211778"
-    },
-    {
-      "id": "rule:aimi:yakousei-jiron:2026-11-20",
-      "seiyuuIds": [
-        "aimi"
-      ],
-      "date": "2026-11-20",
-      "time": "23:00",
-      "title": "愛美と千春の夜行性自論",
-      "category": "radio",
-      "source": "rule",
-      "note": "毎週金曜 23:00配信 · AuDee Podcasts Membership（愛美・千春）",
-      "url": "https://audee-membership.jp/"
-    },
-    {
-      "id": "anilist:204650:ep8",
-      "seiyuuIds": [
-        "aimi"
-      ],
-      "date": "2026-11-20",
-      "time": "23:30",
-      "title": "桃源暗鬼 日光・華厳の滝編 第8話",
-      "category": "anime",
-      "source": "anilist",
-      "note": "CV: 漣水鶏（愛美）",
-      "url": "https://anilist.co/anime/204650"
-    },
     {
       "id": "eventernote:498065",
       "seiyuuIds": [
@@ -327,6 +236,19 @@
       "url": "https://anilist.co/anime/211778"
     },
     {
+      "id": "tweet:tachibana-azusa:2128390860618559976",
+      "seiyuuIds": [
+        "tachibana-azusa"
+      ],
+      "date": "2026-12-03",
+      "time": null,
+      "title": "Netflix『皇妃エリザベート』シーズン3 日本語吹替版 配信開始",
+      "category": "other",
+      "source": "tweet",
+      "note": "CV: ギーゼラ（橘杏咲） · Netflix配信",
+      "url": "https://x.com/anzusaku1012/status/2128390860618559976"
+    },
+    {
       "id": "tweet:tachibana-azusa:2125931230504042835",
       "seiyuuIds": [
         "tachibana-azusa"
@@ -495,6 +417,19 @@
       "source": "anilist",
       "note": "CV: クロエ（橘杏咲）",
       "url": "https://anilist.co/anime/209219"
+    },
+    {
+      "id": "tweet:aimi:2127598574871433724",
+      "seiyuuIds": [
+        "aimi"
+      ],
+      "date": "2026-12-15",
+      "time": null,
+      "title": "スマホゲーム『桃源暗鬼 Crimson Inferno』リリース",
+      "category": "other",
+      "source": "tweet",
+      "note": "CV: 漣水鶏（愛美） · 正式サービス開始",
+      "url": "https://x.com/tougenanki_ci/status/2127598574871433724"
     },
     {
       "id": "anilist:211778:ep11",
@@ -666,6 +601,19 @@
       "url": "https://seigura.com/"
     },
     {
+      "id": "tweet:aimi:2127600935795134614",
+      "seiyuuIds": [
+        "aimi"
+      ],
+      "date": "2027-01-01",
+      "time": "17:00",
+      "title": "Animelo Summer Live 2026 -Messenger- お正月特別編集版 ライブ配信",
+      "category": "program",
+      "source": "tweet",
+      "note": "17:00〜 · U-NEXT ライブ配信",
+      "url": "https://x.com/anisama/status/2127600935795134614"
+    },
+    {
       "id": "rule:aimi:yakousei-jiron:2027-01-01",
       "seiyuuIds": [
         "aimi"
@@ -744,6 +692,19 @@
       "url": "https://audee-membership.jp/"
     },
     {
+      "id": "eventernote:502497",
+      "seiyuuIds": [
+        "aimi"
+      ],
+      "date": "2027-01-16",
+      "time": "18:00",
+      "title": "工藤晴香のくどはるスタジオ 『くどスタ Fan Meeting 2027 in Tokyo』2部",
+      "category": "event",
+      "source": "eventernote",
+      "note": "開場 17:00 / 開演 18:00 / 終演 19:30 · J-SQUARE SHINAGAWA(品川J-SQUARE)",
+      "url": "https://www.eventernote.com/events/502497"
+    },
+    {
       "id": "rule:aimi:kizuna-radio:2027-01-18",
       "seiyuuIds": [
         "aimi"
@@ -783,6 +744,19 @@
       "url": "https://www.1242.com/"
     },
     {
+      "id": "tweet:tachibana-azusa:2127706269813542974",
+      "seiyuuIds": [
+        "tachibana-azusa"
+      ],
+      "date": "2027-01-29",
+      "time": null,
+      "title": "『なのは EXGV』コラボカフェ「リリカル ウォッチ レストラン」開催開始",
+      "category": "other",
+      "source": "tweet",
+      "note": "1/29〜2/6 Sweet Time・2/7〜2/14 Bitter Time · Commune Plaza（池袋）",
+      "url": "https://x.com/exgv_official/status/2127706269813542974"
+    },
+    {
       "id": "rule:aimi:yakousei-jiron:2027-01-29",
       "seiyuuIds": [
         "aimi"
@@ -794,6 +768,32 @@
       "source": "rule",
       "note": "毎週金曜 23:00配信 · AuDee Podcasts Membership（愛美・千春）",
       "url": "https://audee-membership.jp/"
+    },
+    {
+      "id": "rule:tachibana-azusa:seigura-column:2027-02-01",
+      "seiyuuIds": [
+        "tachibana-azusa"
+      ],
+      "date": "2027-02-01",
+      "time": null,
+      "title": "声優グランプリ コラム『橘杏咲の立ち話もなんですから！』更新",
+      "category": "column",
+      "source": "rule",
+      "note": "毎月1日更新 · seigura.com",
+      "url": "https://seigura.com/"
+    },
+    {
+      "id": "rule:aimi:kizuna-radio:2027-02-01",
+      "seiyuuIds": [
+        "aimi"
+      ],
+      "date": "2027-02-01",
+      "time": "20:30",
+      "title": "話しTARINAI！キズナラジオ！",
+      "category": "radio",
+      "source": "rule",
+      "note": "毎週月曜 20:30〜21:00 · ニッポン放送（翌火曜 HiBiKi 配信）",
+      "url": "https://www.1242.com/"
     },
     {
       "id": "tweet:aimi:2125552581556465762",
