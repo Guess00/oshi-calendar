@@ -210,17 +210,17 @@
       "url": "https://anilist.co/anime/209219"
     },
     {
-      "id": "rule:tachibana-azusa:seigura-column:2026-12-01",
+      "id": "tweet:tachibana-azusa:2127600328971632774",
       "seiyuuIds": [
         "tachibana-azusa"
       ],
       "date": "2026-12-01",
       "time": null,
-      "title": "声優グランプリ コラム『橘杏咲の立ち話もなんですから！』更新",
+      "title": "声優グランプリ コラム『橘杏咲の立ち話もなんですから！』最終回更新",
       "category": "column",
-      "source": "rule",
-      "note": "毎月1日更新 · seigura.com",
-      "url": "https://seigura.com/"
+      "source": "tweet",
+      "note": "最終回 · seigura.com",
+      "url": "https://seigura.com/column/azusa29/"
     },
     {
       "id": "anilist:211778:ep9",
@@ -588,19 +588,6 @@
       "url": "https://www.1242.com/"
     },
     {
-      "id": "rule:tachibana-azusa:seigura-column:2027-01-01",
-      "seiyuuIds": [
-        "tachibana-azusa"
-      ],
-      "date": "2027-01-01",
-      "time": null,
-      "title": "声優グランプリ コラム『橘杏咲の立ち話もなんですから！』更新",
-      "category": "column",
-      "source": "rule",
-      "note": "毎月1日更新 · seigura.com",
-      "url": "https://seigura.com/"
-    },
-    {
       "id": "tweet:aimi:2127600935795134614",
       "seiyuuIds": [
         "aimi"
@@ -768,19 +755,6 @@
       "source": "rule",
       "note": "毎週金曜 23:00配信 · AuDee Podcasts Membership（愛美・千春）",
       "url": "https://audee-membership.jp/"
-    },
-    {
-      "id": "rule:tachibana-azusa:seigura-column:2027-02-01",
-      "seiyuuIds": [
-        "tachibana-azusa"
-      ],
-      "date": "2027-02-01",
-      "time": null,
-      "title": "声優グランプリ コラム『橘杏咲の立ち話もなんですから！』更新",
-      "category": "column",
-      "source": "rule",
-      "note": "毎月1日更新 · seigura.com",
-      "url": "https://seigura.com/"
     },
     {
       "id": "rule:aimi:kizuna-radio:2027-02-01",

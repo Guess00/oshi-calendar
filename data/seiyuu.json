@@ -39,18 +39,7 @@
           "label": "パジャナイ"
         }
       ],
-      "recurringRules": [
-        {
-          "id": "seigura-column",
-          "type": "monthly",
-          "dayOfMonth": 1,
-          "time": null,
-          "title": "声優グランプリ コラム『橘杏咲の立ち話もなんですから！』更新",
-          "category": "column",
-          "note": "毎月1日更新 · seigura.com",
-          "url": "https://seigura.com/"
-        }
-      ]
+      "recurringRules": []
     },
     {
       "id": "aimi",
