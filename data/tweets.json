@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-06T00:10:00+09:00",
+  "updatedAt": "2026-12-07T02:59:00+09:00",
   "accounts": {
     "tachibana-azusa": {
       "handle": "anzusaku1012",
       "profileUrl": "https://x.com/anzusaku1012",
-      "lastCheckedAt": "2026-12-06T00:10:00+09:00",
-      "newCount": 14,
+      "lastCheckedAt": "2026-12-07T02:59:00+09:00",
+      "newCount": 0,
       "items": [
         {
           "id": "2128731119533355186",
@@ -367,9 +367,46 @@
         "aimistaff"
       ],
       "profileUrl": "https://x.com/aimi_sound",
-      "lastCheckedAt": "2026-12-06T00:10:00+09:00",
-      "newCount": 29,
+      "lastCheckedAt": "2026-12-07T02:59:00+09:00",
+      "newCount": 3,
       "items": [
+        {
+          "id": "2129595426622030076",
+          "type": "quote",
+          "postedAtJst": "2026-12-07 00:14",
+          "timePrecision": "minute",
+          "summary": "晒照打卡台北应援生贺广告，并引用主办方台北站巡演回顾",
+          "url": "https://x.com/aimi_sound/status/2129595426622030076",
+          "accountRole": "self",
+          "accountHandle": "aimi_sound",
+          "accountBadge": "本人",
+          "media": "photo",
+          "mediaCount": 1
+        },
+        {
+          "id": "2129410517446042029",
+          "type": "original",
+          "postedAtJst": "2026-12-06 12:00",
+          "timePrecision": "minute",
+          "summary": "提醒巡演东京公演周边二轮事前通贩今日23:59截止",
+          "url": "https://x.com/aimistaff/status/2129410517446042029",
+          "accountRole": "staff",
+          "accountHandle": "aimistaff",
+          "accountBadge": "Staff",
+          "media": "photo",
+          "mediaCount": 1
+        },
+        {
+          "id": "2129231102585999743",
+          "type": "original",
+          "postedAtJst": "2026-12-06 00:07",
+          "timePrecision": "minute",
+          "summary": "发推配文“いっぱい”并附上官方粉丝社区OKOMAISON链接",
+          "url": "https://x.com/aimi_sound/status/2129231102585999743",
+          "accountRole": "self",
+          "accountHandle": "aimi_sound",
+          "accountBadge": "本人"
+        },
         {
           "id": "2129217665323692036",
           "type": "quote",
