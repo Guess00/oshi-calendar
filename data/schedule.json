@@ -1,32 +1,6 @@
 {
-  "updatedAt": "2026-12-07T02:54:46+09:00",
+  "updatedAt": "2026-12-08T06:34:00+09:00",
   "events": [
-    {
-      "id": "rule:aimi:kizuna-radio:2026-11-23",
-      "seiyuuIds": [
-        "aimi"
-      ],
-      "date": "2026-11-23",
-      "time": "20:30",
-      "title": "話しTARINAI！キズナラジオ！",
-      "category": "radio",
-      "source": "rule",
-      "note": "毎週月曜 20:30〜21:00 · ニッポン放送（翌火曜 HiBiKi 配信）",
-      "url": "https://www.1242.com/"
-    },
-    {
-      "id": "anilist:209219:ep8",
-      "seiyuuIds": [
-        "tachibana-azusa"
-      ],
-      "date": "2026-11-23",
-      "time": "22:00",
-      "title": "転生ゴブリンだけど質問ある？ 第8話",
-      "category": "anime",
-      "source": "anilist",
-      "note": "CV: クロエ（橘杏咲）",
-      "url": "https://anilist.co/anime/209219"
-    },
     {
       "id": "tweet:aimi:2125436932348071986",
       "seiyuuIds": [
@@ -768,6 +742,32 @@
       "source": "rule",
       "note": "毎週金曜 23:00配信 · AuDee Podcasts Membership（愛美・千春）",
       "url": "https://audee-membership.jp/"
+    },
+    {
+      "id": "eventernote:490856",
+      "seiyuuIds": [
+        "aimi"
+      ],
+      "date": "2027-02-06",
+      "time": "15:15",
+      "title": "Peaky P-key ONEMAN LIVE「OVERDRIVE」昼公演",
+      "category": "event",
+      "source": "eventernote",
+      "note": "開場 14:30 / 開演 15:15 / 終演 16:45 · Spotify O-EAST(Shibuya O-EAST)",
+      "url": "https://www.eventernote.com/events/490856"
+    },
+    {
+      "id": "eventernote:490857",
+      "seiyuuIds": [
+        "aimi"
+      ],
+      "date": "2027-02-06",
+      "time": "18:45",
+      "title": "Peaky P-key ONEMAN LIVE「OVERDRIVE」夜公演",
+      "category": "event",
+      "source": "eventernote",
+      "note": "開場 18:00 / 開演 18:45 / 終演 20:15 · Spotify O-EAST(Shibuya O-EAST)",
+      "url": "https://www.eventernote.com/events/490857"
     },
     {
       "id": "tweet:aimi:2125552581556465762",
