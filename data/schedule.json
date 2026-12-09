@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T06:34:00+09:00",
+  "updatedAt": "2026-12-09T10:59:14+09:00",
   "events": [
     {
       "id": "tweet:aimi:2125436932348071986",
@@ -599,6 +599,19 @@
       "source": "eventernote",
       "note": "開場 11:30 / 開演 13:00 / 終演 18:00 · Kanadevia Hall(TOKYO DOME CITY HALL)",
       "url": "https://www.eventernote.com/events/486245"
+    },
+    {
+      "id": "eventernote:498206",
+      "seiyuuIds": [
+        "aimi"
+      ],
+      "date": "2027-01-08",
+      "time": "19:00",
+      "title": "新春！ブシロードTCG戦略発表会2027",
+      "category": "event",
+      "source": "eventernote",
+      "note": "開演 19:00 / 終演 21:30 · Kanadevia Hall(TOKYO DOME CITY HALL)",
+      "url": "https://www.eventernote.com/events/498206"
     },
     {
       "id": "rule:aimi:yakousei-jiron:2027-01-08",
